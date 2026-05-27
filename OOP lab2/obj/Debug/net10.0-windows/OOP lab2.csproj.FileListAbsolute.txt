@@ -1,0 +1,17 @@
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\bin\Debug\net10.0-windows\OOP lab2.exe
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\bin\Debug\net10.0-windows\OOP lab2.deps.json
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\bin\Debug\net10.0-windows\OOP lab2.runtimeconfig.json
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\bin\Debug\net10.0-windows\OOP lab2.dll
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\bin\Debug\net10.0-windows\OOP lab2.pdb
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\OOP_lab2.Form1.resources
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\OOP lab2.csproj.GenerateResource.cache
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\OOP lab2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\OOP lab2.AssemblyInfoInputs.cache
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\OOP lab2.AssemblyInfo.cs
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\OOP lab2.csproj.CoreCompileInputs.cache
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\OOP lab2.sourcelink.json
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\OOP lab2.dll
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\refint\OOP lab2.dll
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\OOP lab2.pdb
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\OOP lab2.genruntimeconfig.cache
+C:\Users\ladje\Desktop\OOP lab2\OOP lab2\obj\Debug\net10.0-windows\ref\OOP lab2.dll
